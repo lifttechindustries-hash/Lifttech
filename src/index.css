@@ -1,13 +1,66 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Dark mode is default */
+body {
+  --ink: #edf4ff;
+  --muted: #9fb3c9;
+  --accent: #C9A961;
+  --accent-soft: #B8860B;
+  --page-bg: radial-gradient(circle at top, #0b1b2a 0%, #081521 45%, #050d15 100%);
+  --surface: rgba(12, 24, 35, 0.8);
+  --surface-strong: #0f1e2c;
+  --card-bg: #0f1d2a;
+  --card-border: rgba(86, 140, 190, 0.18);
+  --footer-bg: #040a10;
+  --footer-ink: #dbe8f6;
+  --cta-bg: linear-gradient(140deg, var(--accent), var(--accent-soft));
+  --cta-ink: #f4f9ff;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+body[data-theme='dark'] {
+  --ink: #edf4ff;
+  --muted: #9fb3c9;
+  --accent: #C9A961;
+  --accent-soft: #B8860B;
+  --page-bg: radial-gradient(circle at top, #0b1b2a 0%, #081521 45%, #050d15 100%);
+  --surface: rgba(12, 24, 35, 0.8);
+  --surface-strong: #0f1e2c;
+  --card-bg: #0f1d2a;
+  --card-border: rgba(86, 140, 190, 0.18);
+  --footer-bg: #040a10;
+  --footer-ink: #dbe8f6;
+  --cta-bg: linear-gradient(140deg, var(--accent), var(--accent-soft));
+  --cta-ink: #f4f9ff;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--page-bg);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--body);
+  cursor: pointer;
+}
+
+input {
+  font-family: var(--body);
 }

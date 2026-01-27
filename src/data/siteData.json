@@ -1,0 +1,142 @@
+{
+  "brand": {
+    "name": "Lifttech Elevator",
+    "tag": "AMC & Repair Services",
+    "fallbackMark": "LT",
+    "logoSrc": "Logo.png",
+    "logoAlt": "Lifttech Elevator AMC & Repair logo"
+  },
+  "navLinks": [
+    { "label": "Solutions", "href": "#solutions" },
+    { "label": "Technology", "href": "#technology" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "navCta": "Book a Site Visit",
+  "themeToggle": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "hero": {
+    "eyebrow": "AMC & Repair Services",
+    "title": "Expert Lift Maintenance & Repair Services",
+    "sub": "Lifttech Elevator provides comprehensive AMC (Annual Maintenance Contract), repair, and maintenance services for all types of lifts and elevators. We ensure your lifts operate safely and efficiently 24/7.",
+    "actions": [
+      { "label": "Get Quote", "variant": "primary" },
+      { "label": "Emergency Repair", "variant": "ghost" }
+    ],
+    "metrics": [
+      { "value": "500+", "label": "Lifts Serviced" },
+      { "value": "24/7", "label": "Emergency Support" },
+      { "value": "15+", "label": "Years Experience" }
+    ],
+    "panel": {
+      "title": "AMC Services",
+      "meta": "Regular maintenance • Emergency repairs • Modernization",
+      "stats": [
+        { "label": "AMC Contracts", "value": "200+" },
+        { "label": "Response Time", "value": "<2hrs" },
+        { "label": "Satisfaction", "value": "98%" }
+      ]
+    },
+    "caption": "Professional maintenance keeps your lifts running smoothly."
+  },
+  "solutions": {
+    "title": "AMC & Repair Services",
+    "copy": "Comprehensive maintenance and repair services for all types of lifts and elevators. We handle everything from routine maintenance to emergency repairs.",
+    "items": [
+      {
+        "title": "AMC (Annual Maintenance Contract)",
+        "copy": "Comprehensive preventive maintenance to keep your lifts running smoothly and safely.",
+        "bullets": ["Monthly inspections", "Emergency response", "Parts replacement", "Performance monitoring"]
+      },
+      {
+        "title": "Repair Services",
+        "copy": "Expert repair services for all lift components and systems.",
+        "bullets": ["Door systems repair", "Motor & drive repair", "Control panel fixes", "Safety system repairs"]
+      },
+      {
+        "title": "Emergency Repairs",
+        "copy": "24/7 emergency repair services to minimize downtime.",
+        "bullets": ["Immediate response", "On-site technicians", "Spare parts stock", "Temporary solutions"]
+      },
+      {
+        "title": "Lift Modernization",
+        "copy": "Upgrade old lifts with modern technology for better performance and safety.",
+        "bullets": ["Control system upgrades", "Energy efficient drives", "New safety features", "Improved aesthetics"]
+      }
+    ]
+  },
+  "technology": {
+    "title": "Expert Maintenance Technology",
+    "copy": "Our certified technicians use advanced diagnostic tools and modern equipment to ensure your lifts operate at peak performance and safety standards.",
+    "items": [
+      {
+        "title": "Advanced Diagnostics",
+        "copy": "Modern testing equipment for accurate fault detection and performance analysis."
+      },
+      {
+        "title": "Certified Technicians",
+        "copy": "Factory-trained and certified lift maintenance professionals."
+      },
+      {
+        "title": "24/7 Monitoring",
+        "copy": "Continuous monitoring systems for proactive maintenance alerts."
+      },
+      {
+        "title": "Quality Parts",
+        "copy": "Genuine replacement parts from original manufacturers."
+      }
+    ],
+    "specs": [
+      { "value": "500+", "label": "Lifts Serviced" },
+      { "value": "<2hrs", "label": "Response Time" },
+      { "value": "98%", "label": "Customer Satisfaction" }
+    ]
+  },
+  "process": {
+    "title": "Our Service Process",
+    "copy": "Professional maintenance and repair services delivered efficiently and safely.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Initial Assessment",
+        "copy": "On-site inspection to identify maintenance needs and potential issues."
+      },
+      {
+        "step": "02",
+        "title": "Diagnosis & Planning",
+        "copy": "Detailed analysis and preparation of maintenance or repair plan."
+      },
+      {
+        "step": "03",
+        "title": "Service Execution",
+        "copy": "Professional maintenance or repair work by certified technicians."
+      },
+      {
+        "step": "04",
+        "title": "Testing & Verification",
+        "copy": "Comprehensive testing and quality verification before handover."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Need Lift Maintenance or Repair?",
+    "copy": "Contact us today for professional AMC services, emergency repairs, and comprehensive lift maintenance.",
+    "fields": [
+      { "type": "text", "name": "name", "placeholder": "Full name" },
+      { "type": "email", "name": "email", "placeholder": "Email address" },
+      { "type": "text", "name": "city", "placeholder": "Your city" }
+    ],
+    "button": "Get Quote"
+  },
+  "footer": {
+    "brand": "Lifttech Elevator",
+    "tagline": "Professional AMC, repair and maintenance services for all types of lifts across India.",
+    "visitTitle": "Visit",
+    "visit": "Booth no. 79 Vikas nagar, Mauli jagran, Chandigarh 160102",
+    "contactTitle": "Contact",
+    "phone": "+91-8146709202",
+    "email": "info@lifttechelevator.com"
+  }
+}
